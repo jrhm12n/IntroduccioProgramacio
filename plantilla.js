@@ -36,3 +36,21 @@ do {
 for (let fr = 0; fr < 3; fr++) {
   console.log(`For:Este buvle es de ${fr}`);
 }
+
+// Bucle infinito
+// for (;;) {
+//  let i = 0
+//  console.log(`Bucle ${i}`)
+//  i++
+//}
+
+for (let i2 = 0; i2 < 3; i2++) {
+
+  for (let j2 = 0; j2 < 3; j2++) {
+
+    let input = prompt(`Valor en las coordenadas (${i},${j})`, '');
+
+    // ¿Y si quiero salir de aquí hacia Listo (debajo)?
+
+  }
+}
